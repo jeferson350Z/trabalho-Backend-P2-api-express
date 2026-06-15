@@ -1,6 +1,6 @@
 Trabalho P2 – API Express SQL e NoSQL
 
-Aluno: Alexander Nunes Guido
+Aluno: Jeferso  Rosa de Azevedo
 Curso: Engenharia de Software
 Disciplina: Laboratório de Programação FullStack
 Universidade: Univassouras

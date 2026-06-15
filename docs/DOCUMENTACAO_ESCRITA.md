@@ -1,6 +1,13 @@
-Alexander Guido - 202322123
+Jeferson Rosa de Azevedo - 202322094
 
 Documentação
 
-Neste trabalho foi desenvolvida uma API utilizando Node.js e Express com o objetivo de aplicar os conceitos estudados em sala de aula. Para o armazenamento dos dados foram utilizados dois tipos de banco de dados: MySQL para o cadastro de usuários e MongoDB para os recursos de carros, motos e marcas de roupa. A autenticação foi implementada com JWT, permitindo o controle de acesso às rotas protegidas da aplicação. Também foram aplicadas medidas de segurança baseadas nas boas práticas da OWASP, como validação de dados, proteção contra ataques de injeção e limitação de requisições. A documentação da API foi gerada com Swagger, facilitando a visualização e os testes dos endpoints. Além disso, foram criados testes de integração utilizando Jest e Supertest para validar o funcionamento dos recursos desenvolvidos. Todo o projeto foi conteinerizado com Docker, permitindo sua execução de forma padronizada em diferentes ambientes. Com isso, foi possível integrar conceitos de desenvolvimento backend, bancos de dados, segurança, testes e conteinerização em uma única aplicação.
+O projeto foi desenvolvido utilizando Node.js com o framework Express, estruturando uma API REST robusta e modular. Para gerenciamento de variáveis sensíveis, foi utilizado o dotenv com arquivo .env, garantindo segurança na configuração do ambiente. A autenticação foi implementada com JWT (JSON Web Token), permitindo controle de acesso seguro entre cliente e servidor. Além disso, foram aplicados mecanismos de autorização para proteger rotas específicas.
+
+A aplicação utiliza dois tipos de banco de dados: SQL (MySQL) com Sequelize para gerenciamento de usuários e NoSQL (MongoDB) com Mongoose para os recursos de carro, moto e marca de roupa, caracterizando uma arquitetura híbrida. Para segurança, foram adotadas boas práticas baseadas no OWASP, incluindo uso de helmet, rate-limit, xss-clean e mongo-sanitize.
+
+Os testes de integração foram implementados com Jest e Supertest, garantindo o funcionamento correto de todos os endpoints da aplicação. A documentação da API foi gerada automaticamente com Swagger, facilitando o entendimento e uso dos endpoints.
+
+A aplicação foi containerizada com Docker, incluindo Dockerfile e docker-compose para orquestração dos serviços, garantindo portabilidade e padronização do ambiente. O projeto segue uma arquitetura organizada em camadas, promovendo escalabilidade, manutenção e boas práticas de desenvolvimento backend.
+
 
